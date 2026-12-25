@@ -1,5 +1,7 @@
 <div align="center">
 
+![Academic profile banner](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:174B80&height=160&section=header&text=Abdullahi%20Hassan%20Musse&fontSize=32&fontColor=FFFFFF)
+
 # Abdullahi Hassan Musse
 
 **Software Engineering | Applied AI | Full-Stack Development**
@@ -37,6 +39,16 @@ My current research explores supervised classification of online shopping sessio
 
 ## Technical Skills
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-181818?style=flat-square&logo=supabase)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel)
+
+
 | Area | Technologies |
 | --- | --- |
 | Programming | Python, JavaScript, C++ |
@@ -55,6 +67,16 @@ My current research explores supervised classification of online shopping sessio
 | [Somali Psychiatric Association](https://github.com/abdalla-musse/Somali-psychiatric-association-) | Organizational website |
 | [Tokiyo Gaming Store](https://github.com/abdalla-musse/tokiyo-gaming-store) | E-commerce development |
 | [Tourism Project](https://github.com/abdalla-musse/Tourism-project) | Tourism management software |
+
+## GitHub Activity
+
+<div align="center">
+
+[![GitHub statistics](https://github-readme-stats.vercel.app/api?username=abdalla-musse&show_icons=true&theme=github_dark&hide_border=true)](https://github.com/abdalla-musse)
+
+[![Public repository languages](https://github-readme-stats.vercel.app/api/top-langs/?username=abdalla-musse&layout=compact&theme=github_dark&hide_border=true)](https://github.com/abdalla-musse?tab=repositories)
+
+</div>
 
 ## Academic & Professional Interests
 

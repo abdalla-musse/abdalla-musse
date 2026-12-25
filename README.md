@@ -75,11 +75,14 @@ A curated selection of public work, organized by engineering focus. Research cod
 | [CollabCore](https://github.com/abdalla-musse/Collabcore-Project) | Collaborative software engineering |
 | [Portfolio](https://github.com/abdalla-musse/portfolio) | Personal web portfolio |
 | [Somali Psychiatric Association](https://github.com/abdalla-musse/Somali-psychiatric-association-) | Organizational website |
-| [React Native Website](https://github.com/abdalla-musse/react-native-website) | Application development |
 | [Tokiyo Gaming Store](https://github.com/abdalla-musse/tokiyo-gaming-store) | E-commerce development |
 | [Tourism Project](https://github.com/abdalla-musse/Tourism-project) | Tourism management software |
 
 [Browse all public repositories](https://github.com/abdalla-musse?tab=repositories)
+
+## Open-Source Learning Resources
+
+- [React Native Website](https://github.com/abdalla-musse/react-native-website): upstream React Native documentation repository; not presented as original work.
 
 ## Engineering Approach
 

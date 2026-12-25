@@ -1,14 +1,12 @@
 <div align="center">
 
-![Academic profile banner](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:174B80&height=160&section=header&text=Abdullahi%20Hassan%20Musse&fontSize=32&fontColor=FFFFFF)
+![Academic profile banner](https://capsule-render.vercel.app/api?type=waving&color=0:07111F,35:164E63,70:2563EB,100:7C3AED&height=210&section=header&text=Abdullahi%20Hassan%20Musse&fontSize=35&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20%7C%20Applied%20AI&descSize=16&descAlignY=58)
 
-# Abdullahi Hassan Musse
-
-**Software Engineering | Applied AI | Full-Stack Development**
+[![Research and engineering](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1100&color=38BDF8&center=true&vCenter=true&width=600&lines=Software+Engineering;Explainable+AI+Research;Full-Stack+Development)](https://github.com/abdalla-musse)
 
 MSc Software Engineering · Nankai University, China
 
-[Portfolio](https://www.engabdallahassan.com) · [GitHub](https://github.com/abdalla-musse)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.engabdallahassan.com) [![GitHub](https://img.shields.io/badge/GITHUB-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abdalla-musse)
 
 [Research](#research) · [Technical Skills](#technical-skills) · [Projects](#selected-public-projects)
 
@@ -47,14 +45,14 @@ My current research explores supervised classification of online shopping sessio
 
 ## Technical Skills
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-181818?style=flat-square&logo=supabase)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-181818?style=for-the-badge&logo=supabase)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel)
 
 
 | Area | Technologies |
@@ -94,9 +92,9 @@ A curated selection of public work, organized by engineering focus. Research cod
 
 <div align="center">
 
-[![GitHub statistics](https://github-readme-stats.vercel.app/api?username=abdalla-musse&show_icons=true&theme=github_dark&hide_border=true)](https://github.com/abdalla-musse)
+[![GitHub statistics](https://github-readme-stats.vercel.app/api?username=abdalla-musse&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=A78BFA)](https://github.com/abdalla-musse)
 
-[![Public repository languages](https://github-readme-stats.vercel.app/api/top-langs/?username=abdalla-musse&layout=compact&theme=github_dark&hide_border=true)](https://github.com/abdalla-musse?tab=repositories)
+[![Public repository languages](https://github-readme-stats.vercel.app/api/top-langs/?username=abdalla-musse&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=A78BFA)](https://github.com/abdalla-musse?tab=repositories)
 
 </div>
 
@@ -115,6 +113,6 @@ A curated selection of public work, organized by engineering focus. Research cod
 
 Open to academic collaboration and software engineering opportunities.
 
-[Back to top](#abdullahi-hassan-musse)
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:07111F,50:2563EB,100:7C3AED&height=100&section=footer)
 
 </div>

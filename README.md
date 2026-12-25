@@ -60,13 +60,18 @@ My current research explores supervised classification of online shopping sessio
 
 ## Selected Public Projects
 
+A curated selection of public work, organized by engineering focus. Research code and private client systems are not included in this public showcase.
+
 | Project | Focus |
 | --- | --- |
 | [CollabCore](https://github.com/abdalla-musse/Collabcore-Project) | Collaborative software engineering |
 | [Portfolio](https://github.com/abdalla-musse/portfolio) | Personal web portfolio |
 | [Somali Psychiatric Association](https://github.com/abdalla-musse/Somali-psychiatric-association-) | Organizational website |
+| [React Native Website](https://github.com/abdalla-musse/react-native-website) | Application development |
 | [Tokiyo Gaming Store](https://github.com/abdalla-musse/tokiyo-gaming-store) | E-commerce development |
 | [Tourism Project](https://github.com/abdalla-musse/Tourism-project) | Tourism management software |
+
+[Browse all public repositories](https://github.com/abdalla-musse?tab=repositories)
 
 ## GitHub Activity
 

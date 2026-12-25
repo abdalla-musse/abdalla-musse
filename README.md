@@ -8,7 +8,9 @@
 
 MSc Software Engineering · Nankai University, China
 
-[Portfolio](https://www.engabdallahassan.com) · [LinkedIn](https://www.linkedin.com/in/eng-abdullahi-hassan-1a14942a0/) · [GitHub](https://github.com/abdalla-musse)
+[Portfolio](https://www.engabdallahassan.com) · [GitHub](https://github.com/abdalla-musse)
+
+[Research](#research) · [Technical Skills](#technical-skills) · [Projects](#selected-public-projects)
 
 </div>
 
@@ -17,6 +19,12 @@ MSc Software Engineering · Nankai University, China
 ## About Me
 
 I am a master's student in Software Engineering at Nankai University, supported by the MOFCOM scholarship. My interests span applied machine learning, explainable artificial intelligence, and the design of reliable software systems. I enjoy connecting academic research with practical software development.
+
+## Current Focus
+
+- Master's research in reliable and interpretable machine learning
+- Full-stack application development and software architecture
+- Cloud engineering and reproducible research workflows
 
 ## Education & Training
 
@@ -73,6 +81,12 @@ A curated selection of public work, organized by engineering focus. Research cod
 
 [Browse all public repositories](https://github.com/abdalla-musse?tab=repositories)
 
+## Engineering Approach
+
+- Modular software design and maintainable code
+- Database-driven applications and documented interfaces
+- Reproducible experiments and transparent model evaluation
+
 ## GitHub Activity
 
 <div align="center">
@@ -97,5 +111,7 @@ A curated selection of public work, organized by engineering focus. Research cod
 **Research · Engineering · Continuous Learning**
 
 Open to academic collaboration and software engineering opportunities.
+
+[Back to top](#abdullahi-hassan-musse)
 
 </div>

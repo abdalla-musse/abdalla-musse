@@ -1,6 +1,6 @@
 <div align="center">
 
-![Academic profile banner](https://capsule-render.vercel.app/api?type=waving&color=0:07111F,35:164E63,70:2563EB,100:7C3AED&height=210&section=header&text=Abdullahi%20Hassan%20Musse&fontSize=35&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20%7C%20Applied%20AI&descSize=16&descAlignY=58)
+![Animated neon bloom academic banner](./assets/neon-bloom.svg)
 
 [![Research and engineering](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1100&color=38BDF8&center=true&vCenter=true&width=600&lines=Software+Engineering;Explainable+AI+Research;Full-Stack+Development)](https://github.com/abdalla-musse)
 
